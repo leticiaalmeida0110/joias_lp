@@ -76,4 +76,17 @@ public class TipoProdutoController {
 
         return ResponseEntity.noContent().build();
     }
+    
+    @PatchMapping("/{id}/ativar")
+    public ResponseEntity ativar(@PathVariable Integer id) {
+
+        TipoProduto tipo = repository.findById(id)
+                .orElseThrow(() -> new RuntimeException("Tipo de produto não encontrado."));
+
+        tipo.ativar();
+        repository.save(tipo);
+
+        return ResponseEntity.ok(new DadosListagemTipoProduto(tipo));
+    }
+    
 }

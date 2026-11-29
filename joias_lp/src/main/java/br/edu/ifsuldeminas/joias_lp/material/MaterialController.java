@@ -76,4 +76,16 @@ public class MaterialController {
 
         return ResponseEntity.noContent().build();
     }
+    
+    @PatchMapping("/{id}/ativar")
+    public ResponseEntity ativar(@PathVariable Integer id) {
+
+        Material material = repository.findById(id)
+                .orElseThrow(() -> new RuntimeException("Material não encontrado."));
+
+        material.ativar();
+        repository.save(material);
+
+        return ResponseEntity.ok(new DadosListagemMaterial(material));
+    }
 }
