@@ -12,7 +12,7 @@ collection:
     meta:
       id: req_1fb0b6ff02bf4305ba364459ec8e11d8
       created: 1795536906451
-      modified: 1795537057960
+      modified: 1795975241990
       isPrivate: false
       description: ""
       sortKey: -1795536906451
@@ -21,7 +21,7 @@ collection:
       mimeType: application/json
       text: |-
         {
-          "nome": "Anel"
+          "nome": "Brinco"
         }
     headers:
       - name: Content-Type
@@ -39,7 +39,7 @@ collection:
     meta:
       id: req_ebfccffb979040719a8000483b5062a0
       created: 1795537065612
-      modified: 1795537119641
+      modified: 1795972862755
       isPrivate: false
       description: ""
       sortKey: -1795537065612
@@ -116,7 +116,7 @@ collection:
     meta:
       id: req_63547360b4ee4c939c2d047baec325fa
       created: 1795537379009
-      modified: 1795537405433
+      modified: 1795561779178
       isPrivate: false
       description: ""
       sortKey: -1795537379009
@@ -134,7 +134,7 @@ collection:
     meta:
       id: req_6faee65b9d194f3ab472de7975cdf196
       created: 1795537436386
-      modified: 1795537564800
+      modified: 1795973139124
       isPrivate: false
       description: ""
       sortKey: -1795537436386
@@ -143,11 +143,11 @@ collection:
       mimeType: application/json
       text: |-
         {
-          "id": 1,
-          "nome": "Anel de Prata 925",
+          "id": 2,
+          "nome": "Anel Romanel",
           "valor": 99.90,
           "quantidade": 15,
-          "descricao": "Anel de prata 925 com acabamento delicado"
+          "descricao": "Anel com acabamento delicado"
         }
     headers:
       - name: Content-Type
@@ -178,30 +178,12 @@ collection:
         send: true
         store: true
       rebuildPath: true
-  - url: http://localhost:8082/produtos
-    name: Teste
-    meta:
-      id: req_2d0c11dd2e764d9fb0bad88043076c00
-      created: 1795538719282
-      modified: 1795538775959
-      isPrivate: false
-      description: ""
-      sortKey: -1795538719282
-    method: GET
-    settings:
-      renderRequestBody: true
-      encodeUrl: true
-      followRedirects: global
-      cookies:
-        send: true
-        store: true
-      rebuildPath: true
   - url: http://localhost:8082/tipos-produtos
     name: Listar Tipo de Produto
     meta:
       id: req_21ec4289a59a4f83b53e717665f5b534
       created: 1795538779249
-      modified: 1795538806962
+      modified: 1795974864427
       isPrivate: false
       description: ""
       sortKey: -1795538779249
@@ -214,12 +196,12 @@ collection:
         send: true
         store: true
       rebuildPath: true
-  - url: http://localhost:8082/tipos-produtos/1
+  - url: http://localhost:8082/tipos-produtos/3
     name: Consultar Tipo Por ID
     meta:
       id: req_4441618cc088436a985dc8d8bd6d75ba
       created: 1795538822213
-      modified: 1795538859605
+      modified: 1795974827204
       isPrivate: false
       description: ""
       sortKey: -1795538822213
@@ -237,7 +219,7 @@ collection:
     meta:
       id: req_d9f61a96dc5c4dd6b52093341e0259d7
       created: 1795538892529
-      modified: 1795538956197
+      modified: 1795974653852
       isPrivate: false
       description: ""
       sortKey: -1795538892529
@@ -246,9 +228,9 @@ collection:
       mimeType: application/json
       text: |-
         {
-          "id": 1,
-          "nome": "Anel Feminino",
-          "descricao": "Anéis para uso diário e ocasiões especiais"
+          "id": 3,
+          "nome": "Brinco Rommanel",
+          "descricao": "Brinco Rommanel com pedras"
         }
     headers:
       - name: Content-Type
@@ -261,12 +243,12 @@ collection:
         send: true
         store: true
       rebuildPath: true
-  - url: http://localhost:8082/tipos-produtos/1
+  - url: http://localhost:8082/tipos-produtos/3
     name: Excluir Tipo Produto
     meta:
       id: req_2a9622822a5d4eaa96c6d83ebf8f9a66
       created: 1795538982896
-      modified: 1795539006551
+      modified: 1795974679785
       isPrivate: false
       description: ""
       sortKey: -1795538982896
@@ -302,7 +284,7 @@ collection:
     meta:
       id: req_41447e40bf5c41d6bb2c8f78c1ff2f81
       created: 1795539078710
-      modified: 1795539098856
+      modified: 1795972980969
       isPrivate: false
       description: ""
       sortKey: -1795539078710
@@ -320,7 +302,7 @@ collection:
     meta:
       id: req_b6d5bf954648443094d658b0e169662d
       created: 1795539115404
-      modified: 1795539157512
+      modified: 1795973280454
       isPrivate: false
       description: ""
       sortKey: -1795539115404
@@ -344,12 +326,12 @@ collection:
         send: true
         store: true
       rebuildPath: true
-  - url: http://localhost:8082/materiais/1
+  - url: http://localhost:8082/materiais/4
     name: Excluir Material
     meta:
       id: req_587f044b91cc40e79b636a730d9d3cb5
       created: 1795539173932
-      modified: 1795539199208
+      modified: 1795973237978
       isPrivate: false
       description: ""
       sortKey: -1795539173932
@@ -522,16 +504,16 @@ collection:
         send: true
         store: true
       rebuildPath: true
-  - url: http://localhost:8082/produtos
-    name: Exclusão Lógica
+  - url: http://localhost:8082/produtos/2/ativar
+    name: Ativar Produto
     meta:
-      id: req_411e14cea5274b73b7d5fdccfadfeead
-      created: 1795539820914
-      modified: 1795539871011
+      id: req_10a2b64e0e514303806ab1be5257d86a
+      created: 1795562465024
+      modified: 1795973291304
       isPrivate: false
       description: ""
-      sortKey: -1795539820914
-    method: GET
+      sortKey: -1795562465024
+    method: PATCH
     settings:
       renderRequestBody: true
       encodeUrl: true
@@ -540,30 +522,16 @@ collection:
         send: true
         store: true
       rebuildPath: true
-  - url: http://localhost:8082/produtos
-    name: Cadastrar Produto Teste
+  - url: http://localhost:8082/materiais/1/ativar
+    name: Ativar Material
     meta:
-      id: req_b76ed8af1e6647329ea3ee7d01ffb7de
-      created: 1795539945266
-      modified: 1795539989319
+      id: req_8b59c918d74d445186a38b8992dcbb06
+      created: 1795973244360
+      modified: 1795973301548
       isPrivate: false
       description: ""
-      sortKey: -1795539945266
-    method: POST
-    body:
-      mimeType: application/json
-      text: |-
-        {
-          "nome": "Anel teste exclusao",
-          "valor": 80.00,
-          "quantidade": 3,
-          "descricao": "Produto para testar exclusao logica",
-          "tipoProdutoId": 1,
-          "materialId": 1
-        }
-    headers:
-      - name: Content-Type
-        value: application/json
+      sortKey: -1795973244360
+    method: PATCH
     settings:
       renderRequestBody: true
       encodeUrl: true
@@ -572,120 +540,16 @@ collection:
         send: true
         store: true
       rebuildPath: true
-  - url: http://localhost:8082/tipos-produtos
-    name: Consultar Tipos Cadastrados
+  - url: http://localhost:8082/tipos-produtos/3/ativar
+    name: Ativar Tipo Produto
     meta:
-      id: req_c0950b3960be49658c1205e9a27be35b
-      created: 1795540043093
-      modified: 1795540172522
+      id: req_0ac07494c87148489f1f6ad24f99a01a
+      created: 1795973772620
+      modified: 1795974691944
       isPrivate: false
       description: ""
-      sortKey: -1795540043093
-    method: GET
-    settings:
-      renderRequestBody: true
-      encodeUrl: true
-      followRedirects: global
-      cookies:
-        send: true
-        store: true
-      rebuildPath: true
-  - url: http://localhost:8082/tipos-produtos
-    name: Teste Cadastrar Tipo Produto
-    meta:
-      id: req_699d72c5187a4510a7fc0a91e5eeda3b
-      created: 1795540262417
-      modified: 1795540302754
-      isPrivate: false
-      description: ""
-      sortKey: -1795540262417
-    method: POST
-    body:
-      mimeType: application/json
-      text: |-
-        {
-          "nome": "Anel"
-        }
-    headers:
-      - name: Content-Type
-        value: application/json
-    settings:
-      renderRequestBody: true
-      encodeUrl: true
-      followRedirects: global
-      cookies:
-        send: true
-        store: true
-      rebuildPath: true
-  - url: http://localhost:8082/materiais
-    name: Cadastrar Material
-    meta:
-      id: req_ddcafa124072489ba215d3e1c9683364
-      created: 1795540421064
-      modified: 1795540500504
-      isPrivate: false
-      description: ""
-      sortKey: -1795540421064
-    method: POST
-    body:
-      mimeType: application/json
-      text: |-
-        {
-          "nome": "Prata"
-        }
-    headers:
-      - name: Content-Type
-        value: application/json
-    settings:
-      renderRequestBody: true
-      encodeUrl: true
-      followRedirects: global
-      cookies:
-        send: true
-        store: true
-      rebuildPath: true
-  - url: http://localhost:8082/produtos
-    name: Cadastrar Produto Teste
-    meta:
-      id: req_5104d0224198448cb8b6692cff8e33f7
-      created: 1795540519236
-      modified: 1795540550998
-      isPrivate: false
-      description: ""
-      sortKey: -1795540519236
-    method: POST
-    body:
-      mimeType: application/json
-      text: |-
-        {
-          "nome": "Anel teste exclusao",
-          "valor": 80.00,
-          "quantidade": 3,
-          "descricao": "Produto para testar exclusao logica",
-          "tipoProdutoId": 2,
-          "materialId": 2
-        }
-    headers:
-      - name: Content-Type
-        value: application/json
-    settings:
-      renderRequestBody: true
-      encodeUrl: true
-      followRedirects: global
-      cookies:
-        send: true
-        store: true
-      rebuildPath: true
-  - url: http://localhost:8082/produtos
-    name: New Request
-    meta:
-      id: req_8cf0c6b0b1e94cc9825db18a64dfe017
-      created: 1795540582430
-      modified: 1795540647929
-      isPrivate: false
-      description: ""
-      sortKey: -1795540582430
-    method: GET
+      sortKey: -1795973772620
+    method: PATCH
     settings:
       renderRequestBody: true
       encodeUrl: true
